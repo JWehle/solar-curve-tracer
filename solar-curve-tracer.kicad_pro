@@ -517,7 +517,11 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {
+      "+12V": "rgb(245, 255, 36)",
+      "+3.3V": "rgb(22, 255, 233)",
+      "+5V": "rgb(19, 255, 54)"
+    },
     "netclass_assignments": null,
     "netclass_patterns": []
   },
